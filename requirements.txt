@@ -1,5 +1,5 @@
 django==2.2.0
 requests==2.19.0
-pyyaml==5.3
+pyyaml==5.4
 jinja2==2.10
 urllib3==1.24.1
